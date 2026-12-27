@@ -14,7 +14,7 @@ Send a query and get up to 100 results with titles, links, descriptions and favi
 It is written in Python with no third-party packages, and needs no API key, database or build step.
 
 > [!IMPORTANT]
-> **Callers' IP addresses are sent to Microsoft.** Each search passes the caller's IP address to Bing. See the [IP notice](#ip-notice) before you share your API with anyone.
+> **Callers' IP addresses are sent to Microsoft (Bing).** Each search passes the caller's IP address. See the [IP notice](#ip-notice) before you share your API with anyone.
 
 ## Usage
 
