@@ -8,6 +8,7 @@ Send a query and get up to 100 results with titles, links, descriptions and favi
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sriail/search-api)
 
 [Usage](#usage) · [Deployment](#deployment) · [IP notice](#ip-notice) · [How it works](#how-it-works)
+
 Developed by Sriail Under the MIT license, see [License](./LICENSE.md)
 
 </div>
