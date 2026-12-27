@@ -11,6 +11,7 @@ Send a query and get up to 100 results with titles, links, descriptions and favi
 
 Developed by Sriail Under the MIT license, see [License](./LICENSE.md)
 
+
 </div>
 
 It is written in Python with no third-party packages, and needs no API key, database or build step.
