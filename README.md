@@ -2,7 +2,7 @@
 
 # Search API
 
-A small JSON API for Bing web search, running on Cloudflare Workers.<br>
+A JSON API for Bing web search, running on Cloudflare Workers.<br>
 Send a query and get up to 100 results with titles, links, descriptions and favicons.
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sriail/search-api)
