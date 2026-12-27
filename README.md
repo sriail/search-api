@@ -5,9 +5,10 @@
 A small JSON API for Bing web search, running on Cloudflare Workers.<br>
 Send a query and get up to 100 results with titles, links, descriptions and favicons.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/YOUR_USERNAME/YOUR_REPO)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sriail/search-api)
 
 [Usage](#usage) · [Deployment](#deployment) · [IP notice](#ip-notice) · [How it works](#how-it-works)
+Developed by Sriail Under the MIT license, see [License](./LICENSE.md)
 
 </div>
 
@@ -75,7 +76,7 @@ Errors use the same JSON format, with the reason in `status.message`.
 
 ### Option 1: Deploy button
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/YOUR_USERNAME/YOUR_REPO)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sriail/search-api)
 
 Cloudflare copies this repository to your GitHub or GitLab account, then builds and deploys it to your Cloudflare account.
 
@@ -161,4 +162,4 @@ The Worker's code does not store searches or IP addresses. Cloudflare handles th
 
 ## Disclaimer
 
-This is an unofficial project, not affiliated with or endorsed by Microsoft or Cloudflare. It reads Bing's public web pages, so it can stop working when Bing changes them. You are responsible for following Bing's terms of use and the privacy laws that apply to you.
+This is an unofficial project, not affiliated with or endorsed by Microsoft or Cloudflare. It reads Bing's public web pages, so it can stop working when Bing changes them. You are responsible for following Bing's terms of use and the privacy laws that apply to you. For more information, read the [Microsoft Service Agreement (MSA)](https://www.microsoft.com/servicesagreement) and the [Cloudflare Terms of Service](https://www.cloudflare.com/website-terms/)
