@@ -161,4 +161,4 @@ The Worker's code does not store searches or IP addresses. Cloudflare handles th
 
 ## Disclaimer
 
-This is an unofficial project, not affiliated with or endorsed by Microsoft or Cloudflare. It reads Bing's public web pages, so it can stop working when Bing changes them. You are responsible for following Bing's terms of use and the privacy laws that apply to you. For more information, read the [Microsoft Service Agreement (MSA)](https://www.microsoft.com/servicesagreement) and the [Cloudflare Terms of Service](https://www.cloudflare.com/website-terms/)
+This is an unofficial project, not affiliated with or endorsed by Microsoft or Cloudflare. It reads Bing's public web pages, so it can stop working when Bing changes them. You are responsible for following Bing's terms of use and the privacy laws that apply to you. For more information, read the [Microsoft Service Agreement (MSA)](https://www.microsoft.com/servicesagreement) and the [Cloudflare Terms of Service](https://www.cloudflare.com/website-terms/).
