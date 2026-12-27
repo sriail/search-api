@@ -1,0 +1,12 @@
+name = "bing-search-api"
+main = "index.py"
+compatibility_date = "2026-12-26"
+# disable_python_external_sdk: since compatibility date 2026-04-21 the Python SDK (`import workers`)
+# is no longer built in. This flag turns it back on, so plain `npx wrangler` works with just these
+# two files. Without it you would need pywrangler, uv and a pyproject.toml.
+compatibility_flags = ["python_workers", "disable_python_external_sdk"]
+
+[vars]
+# "*" allows everyone. Otherwise a comma-separated list of origins and/or IPs/CIDRs, for example
+# "https://mysite.com,203.0.113.7,198.51.100.0/24"
+ALLOWED_ORIGINS = "*"
