@@ -112,6 +112,13 @@ You need a [Cloudflare account](https://dash.cloudflare.com/sign-up), [Node.js](
 
 To run it on your own computer, use `npx wrangler dev`. Larger searches may come back short there, because Wrangler does not pass on the caller's IP address locally.
 
+### Option 3: Free endpoint
+
+> [!NOTE]
+> Due to bots, we limit the free endpoint to only 7 results per request. you can deploy your own using the steps above for 100 results per request (and above if confgured)
+
+For testing, feel free to use our free endpoint at [https://search-api.sriail.workers.dev/](https://search-api.sriail.workers.dev/) using get
+
 ### Settings
 
 `ALLOWED_ORIGINS` in `wrangler.toml` controls who can use the API. Deploy again after changing it.
