@@ -30,6 +30,12 @@ GET /api/search/q=jazz+history&results=25
 | `q` | Yes | | Search query, up to 500 characters. URL-encode it. |
 | `results` | No | `10` | Number of results, from 1 to 100. Higher values are treated as 100. |
 
+Example request (using public endpoint):
+
+```http
+https://bing-search-api.mackinleymorrone.workers.dev/api/search?q=jazz+history&results=1
+```
+
 Example response:
 
 ```json
