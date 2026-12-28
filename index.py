@@ -47,6 +47,8 @@ FALLBACK_RES = {
 # The page number Bing highlights in its pager. Only "1" is meaningful to us: further in, the
 # number does not follow `first` exactly (first=31 and first=41 can both say page 4).
 ACTIVE_PAGE_RE = re.compile(rb'aria-label="Page (\d+)"\s+class="sb_pagS')
+# Id of the page 1 response, which Bing puts in its own links to later pages.
+PAGE_ONE_ID_RE = re.compile(rb"[?&;]FPIG=(\w+)")
 # Click id that Bing adds to some destinations. It is new on every request, so leaving it in would
 # make the same result look like a different URL on each page.
 TRACKING_RE = re.compile(r"(?<=[?&])msockid=[^&#]*&?")
@@ -303,6 +305,7 @@ class BingClient:
         if caller_ip:
             self.headers["CF-Connecting-IP"] = caller_ip
         self.cookies = {}
+        self.page_one_id = None
         self.slots = asyncio.Semaphore(MAX_IN_FLIGHT)
         self.refused = None
 
@@ -320,6 +323,9 @@ class BingClient:
         Page 1 goes first because it sets the cookies. The rest are queued together.
         """
         first = await self.get_page(0)
+        if not isinstance(first, ApiError):
+            found = PAGE_ONE_ID_RE.search(first.to_bytes())
+            self.page_one_id = found and found.group(1).decode()
         rest = [asyncio.ensure_future(self.get_page(i)) for i in range(1, count)]
         return first, rest
 
@@ -327,7 +333,12 @@ class BingClient:
         params = {"q": self.query, "webscp": 1}
         first = FIRST_START + index * PAGE_SIZE
         if first > 1:  # an explicit first=1 makes Bing repeat page 1 for the rest of the session
+            # Same form as Bing's own "Next" link. With only `first`, Bing often answers with page 1
+            # again (measured December 2026).
+            if self.page_one_id:
+                params["FPIG"] = self.page_one_id
             params["first"] = first
+            params["FORM"] = "PORE"
         url = f"{BING_URL}?{urlencode(params)}"
         for last_try in (False, True):
             if self.refused:
