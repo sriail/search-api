@@ -33,7 +33,9 @@ GET /api/search/q=jazz+history&results=25
 Example request (using public endpoint):
 
 ```http
-https://bing-search-api.mackinleymorrone.workers.dev/api/search?q=jazz+history&results=1
+GET /api/search?q=jazz+history&results=1 HTTP/1.1
+Host: bing-search-api.mackinleymorrone.workers.dev
+
 ```
 
 Example response:
