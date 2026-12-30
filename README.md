@@ -34,7 +34,7 @@ Example request (using public endpoint):
 
 ```http
 GET /api/search?q=jazz+history&results=1 HTTP/1.1
-Host: bing-search-api.mackinleymorrone.workers.dev
+Host: search-api.sriail.workers.dev
 
 ```
 
